@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ESCLADE DIGITAL AGENCY</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- MAC TOP BAR -->
+  <header class="mac-topbar">
+    <div class="mac-controls">
+      <span class="red"></span>
+      <span class="yellow"></span>
+      <span class="green"></span>
+    </div>
+    <div class="mac-title">ESCLADE DIGITAL AGENCY</div>
+    <div class="mac-menu">☰</div>
+  </header>
+
+  <!-- MAC SIDEBAR -->
+  <aside class="mac-sidebar">
+    <div class="dock-item" onclick="scrollToId('hero')">🏠</div>
+    <div class="dock-item" onclick="scrollToId('work')">💼</div>
+    <div class="dock-item" onclick="scrollToId('about')">👤</div>
+    <div class="dock-item" onclick="scrollToId('contact')">✉️</div>
+  </aside>
+
+  <!-- SCROLL INDICATOR -->
+  <div class="scroll-indicator" onclick="scrollToId('services')">
+    <div class="mouse"><span></span></div>
+    <p>Scroll</p>
+  </div>
+
+  <!-- HERO -->
+  <main id="hero" class="hero">
+    <section class="hero-left">
+      <p class="intro">Hi, I am</p>
+      <h1>Vatsalya<br />Yadav</h1>
+      <p class="role">Video Editor</p>
+
+      <!-- ✅ FINAL WORKING BUTTONS -->
+      <div class="buttons">
+        <button class="btn primary" onclick="openResume()">Resume</button>
+        <button class="btn secondary" onclick="scrollToId('contact')">Hire Me</button>
+        <button class="btn icon" onclick="openLinkedIn()">in</button>
+      </div>
+    </section>
+
+    <section class="hero-right">
+      <canvas id="bg"></canvas>
+    </section>
+  </main>
+
+  <!-- SERVICES -->
+  <section id="services" class="services-section">
+    <div class="services-left">
+      <span class="label">OUR SERVICES</span>
+      <h2>What We Do?</h2>
+      <p class="desc">
+        We craft cinematic video edits, motion graphics,
+        and digital storytelling experiences that elevate brands.
+      </p>
+      <button class="view-services" onclick="scrollToId('work')">
+        View All Services
+      </button>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="icon">🎞️</div>
+        <h3>Motion Graphics</h3>
+        <p>High-end motion design to elevate storytelling.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">✂️</div>
+        <h3>Scriptwriting & Editing</h3>
+        <p>From raw footage to cinematic narratives.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">📤</div>
+        <h3>Video Distribution</h3>
+        <p>Optimized delivery for social & commercial platforms.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">☁️</div>
+        <h3>Video Hosting</h3>
+        <p>Secure, scalable video management solutions.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section id="work" class="section portfolio">
+  <h2>My Portfolio</h2>
+  <p>
+    Selected video edits, cinematic storytelling projects,
+    and digital branding work created for clients and agencies.
+  </p>
+
+  <div class="portfolio-actions">
+    <a href="https://portfolio.malloy.sg/vatsalya" target="_blank" class="btn primary">
+      View Full Portfolio
+    </a>
+  </div>
+</section>
+
+  <!-- ABOUT -->
+  <!-- ABOUT -->
+<section id="about" class="section alt">
+  <h2>About Me</h2>
+  <p>
+    I’m a professional video editor and creative technologist,
+    blending cinematic visuals with modern digital experiences.
+    
+    The special softwares and services ..
+  </p>
+
+  <!-- SKILLS -->
+  <div class="skills">
+    <span>Premiere Pro</span>
+    <span>After Effects</span>
+    <span>DaVinci Resolve</span>
+    <span>Motion Graphics</span>
+    <span>Color Grading</span>
+    <span>Sound Design</span>
+  </div>
+</section>
+
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <h2>Let’s Connect</h2>
+    <p>Email: <strong>Vatsalyarao10@gmail.com</strong></p>
+  </section>
+
+  <!-- ✅ BUTTON LOGIC -->
+  <script>
+    function scrollToId(id) {
+      document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function openResume() {
+      window.open(
+        'https://portfolio.malloy.sg/vatsalya',
+        '_blank'
+      );
+    }
+
+    function openLinkedIn() {
+      window.open(
+        'https://www.linkedin.com/in/raovatsalyayadav/',
+        '_blank'
+      );
+    }
+  </script>
+
+  <!-- THREE JS -->
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
